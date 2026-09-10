@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidade — Resenha FC</title>
+  <title>Política de Privacidade — Resenha Score</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { background: #131313; color: #e5e2e1; font-family: system-ui, sans-serif; padding: 24px; }
@@ -12,7 +12,8 @@
     .back:hover { color: #4ae183; }
     .header { background: #4ae18310; border: 1px solid #4ae18330; border-radius: 14px; padding: 20px; margin-bottom: 32px; }
     .header h1 { font-size: 22px; color: #4ae183; margin-bottom: 6px; }
-    .header p { color: #d0c5af; font-size: 13px; line-height: 1.6; }
+    .header p { color: #d0c5af; font-size: 13px; line-height: 1.7; }
+    .header p + p { margin-top: 10px; }
     .section { background: #201f1f; border: 1px solid #4d463540; border-radius: 14px; padding: 20px; margin-bottom: 16px; }
     .section-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
     .icon { width: 36px; height: 36px; border-radius: 10px; background: #4ae18315; border: 1px solid #4ae18335; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
@@ -21,8 +22,10 @@
     ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
     li { display: flex; gap: 10px; align-items: flex-start; }
     .dot { width: 6px; height: 6px; border-radius: 50%; background: #4ae183; margin-top: 8px; flex-shrink: 0; }
-    li p { color: #d0c5af; font-size: 14px; line-height: 1.7; }
-    .footer { text-align: center; margin-top: 32px; padding-bottom: 48px; color: #d0c5af80; font-size: 12px; }
+    li p, .section > p { color: #d0c5af; font-size: 14px; line-height: 1.7; }
+    .section > p + p { margin-top: 10px; }
+    a { color: #4ae183; }
+    .footer { text-align: center; margin-top: 32px; padding-bottom: 48px; color: #d0c5af80; font-size: 12px; line-height: 1.7; }
   </style>
 </head>
 <body>
@@ -30,51 +33,134 @@
     <a class="back" href="../">← Voltar</a>
 
     <div class="header">
-      <h1>Sua privacidade importa</h1>
-      <p>Última atualização: junho de 2025. Aqui explicamos como coletamos, usamos e protegemos suas informações.</p>
+      <h1>Política de Privacidade</h1>
+      <p>Esta Política de Privacidade descreve como o aplicativo <strong>Resenha Score</strong> (publicado na Google Play Store como <strong>&ldquo;Resenha Score: Resultados&rdquo;</strong>, identificador <strong>com.sertaotech.resenhascorefc</strong>) coleta, usa, compartilha e protege as suas informações.</p>
+      <p>O aplicativo é desenvolvido e mantido por <strong>Sertão Tech</strong>, que atua como controladora dos dados. Contato: <a href="mailto:sertaotech1@gmail.com">sertaotech1@gmail.com</a>.</p>
+      <p>Última atualização: setembro de 2026.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div class="icon">🪪</div>
+        <h2>Quem somos</h2>
+      </div>
+      <div class="divider"></div>
+      <ul>
+        <li><div class="dot"></div><p>Aplicativo: <strong>Resenha Score</strong> (&ldquo;Resenha Score: Resultados&rdquo; na Google Play Store).</p></li>
+        <li><div class="dot"></div><p>Desenvolvedor e controlador dos dados: <strong>Sertão Tech</strong>.</p></li>
+        <li><div class="dot"></div><p>Contato para assuntos de privacidade: <a href="mailto:sertaotech1@gmail.com">sertaotech1@gmail.com</a>.</p></li>
+      </ul>
     </div>
 
     <div class="section">
       <div class="section-head">
         <div class="icon">🔒</div>
-        <h2>Coleta de Dados</h2>
+        <h2>Dados que coletamos</h2>
       </div>
       <div class="divider"></div>
       <ul>
-        <li><div class="dot"></div><p>Informações fornecidas voluntariamente durante o cadastro, como nome e e-mail.</p></li>
-        <li><div class="dot"></div><p>Dados de uso da plataforma, como partidas visualizadas e preferências.</p></li>
-        <li><div class="dot"></div><p>Especificações técnicas do dispositivo para otimização da experiência.</p></li>
+        <li><div class="dot"></div><p><strong>Cadastro:</strong> nome e e-mail informados por você ao criar uma conta. A autenticação é feita por meio do serviço Supabase.</p></li>
+        <li><div class="dot"></div><p><strong>Uso do aplicativo:</strong> partidas e competições visualizadas, times seguidos, favoritos, bolões criados ou dos quais você participa e preferências de idioma.</p></li>
+        <li><div class="dot"></div><p><strong>Dispositivo e diagnóstico:</strong> modelo do aparelho, sistema operacional, versão do app, idioma e dados técnicos usados para funcionamento, estabilidade e correção de erros.</p></li>
+        <li><div class="dot"></div><p><strong>Notificações:</strong> um token de notificação push do dispositivo, para enviar alertas de partidas que você optar por acompanhar.</p></li>
+        <li><div class="dot"></div><p><strong>Publicidade:</strong> o identificador de publicidade do dispositivo (Advertising ID), endereço IP e dados de interação com anúncios, coletados pelo Google AdMob (veja a seção &ldquo;Publicidade&rdquo;).</p></li>
+      </ul>
+      <p>Não coletamos localização precisa, contatos, fotos, áudio nem dados financeiros.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div class="icon">⚙️</div>
+        <h2>Como usamos os dados</h2>
+      </div>
+      <div class="divider"></div>
+      <ul>
+        <li><div class="dot"></div><p>Autenticar o seu acesso e manter a sua conta e as suas preferências.</p></li>
+        <li><div class="dot"></div><p>Exibir jogos, estatísticas, rankings e notícias, e permitir a criação e a participação em bolões.</p></li>
+        <li><div class="dot"></div><p>Enviar notificações sobre partidas que você escolheu acompanhar.</p></li>
+        <li><div class="dot"></div><p>Manter o app funcionando, medir estabilidade e corrigir problemas.</p></li>
+        <li><div class="dot"></div><p>Exibir anúncios que financiam o aplicativo.</p></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div class="icon">📣</div>
+        <h2>Publicidade</h2>
+      </div>
+      <div class="divider"></div>
+      <ul>
+        <li><div class="dot"></div><p>O aplicativo exibe anúncios fornecidos pelo <strong>Google AdMob</strong>. O AdMob pode coletar e processar o identificador de publicidade do dispositivo, endereço IP, informações do dispositivo e dados sobre a sua interação com os anúncios.</p></li>
+        <li><div class="dot"></div><p>Esses dados podem ser usados para exibir anúncios personalizados ou não personalizados e para medir o desempenho das campanhas.</p></li>
+        <li><div class="dot"></div><p>Você pode redefinir o identificador de publicidade ou desativar a personalização de anúncios nas configurações do seu dispositivo Android (Configurações &rarr; Google &rarr; Anúncios).</p></li>
+        <li><div class="dot"></div><p>Saiba mais em <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>.</p></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div class="icon">🔗</div>
+        <h2>Compartilhamento e serviços de terceiros</h2>
+      </div>
+      <div class="divider"></div>
+      <ul>
+        <li><div class="dot"></div><p><strong>Supabase</strong> — autenticação e armazenamento da sua conta e dos seus dados de uso.</p></li>
+        <li><div class="dot"></div><p><strong>Google AdMob</strong> — exibição de anúncios.</p></li>
+        <li><div class="dot"></div><p><strong>Expo</strong> — envio de notificações push e distribuição de atualizações do aplicativo.</p></li>
+        <li><div class="dot"></div><p>Dados de jogos, estatísticas e notícias vêm de provedores externos de conteúdo esportivo; nenhuma informação pessoal sua é enviada a eles.</p></li>
+        <li><div class="dot"></div><p>Nunca vendemos os seus dados pessoais. Só compartilhamos o necessário para os serviços acima ou quando exigido por lei.</p></li>
       </ul>
     </div>
 
     <div class="section">
       <div class="section-head">
         <div class="icon">✅</div>
-        <h2>Seus Direitos</h2>
+        <h2>Seus direitos</h2>
       </div>
       <div class="divider"></div>
       <ul>
-        <li><div class="dot"></div><p>Você pode solicitar uma cópia dos seus dados pessoais enviando um e-mail para <a href="mailto:sertaotech1@gmail.com" style="color: #4ae183;">sertaotech1@gmail.com</a>.</p></li>
-        <li><div class="dot"></div><p>Você pode solicitar a exclusão da sua conta e de todos os seus dados.</p></li>
-        <li><div class="dot"></div><p>Para excluir sua conta, acesse Perfil → Editar perfil → Excluir minha conta.</p></li>
+        <li><div class="dot"></div><p>Você pode solicitar acesso, correção ou uma cópia dos seus dados pessoais pelo e-mail <a href="mailto:sertaotech1@gmail.com">sertaotech1@gmail.com</a>.</p></li>
+        <li><div class="dot"></div><p>Você pode excluir a sua conta e todos os dados associados diretamente no app: <strong>Perfil &rarr; Editar perfil &rarr; Excluir minha conta</strong>. Também é possível pedir a exclusão pelo e-mail acima.</p></li>
+        <li><div class="dot"></div><p>Você pode retirar o seu consentimento a qualquer momento excluindo a conta e desinstalando o aplicativo.</p></li>
       </ul>
     </div>
 
     <div class="section">
       <div class="section-head">
-        <div class="icon">⚖️</div>
-        <h2>Conformidade Legal</h2>
+        <div class="icon">🛡️</div>
+        <h2>Retenção e segurança</h2>
       </div>
       <div class="divider"></div>
       <ul>
-        <li><div class="dot"></div><p>Estamos em conformidade com a LGPD (Lei Geral de Proteção de Dados).</p></li>
-        <li><div class="dot"></div><p>Compartilhamos apenas informações não identificáveis publicamente com parceiros.</p></li>
-        <li><div class="dot"></div><p>Nunca vendemos seus dados pessoais a terceiros.</p></li>
+        <li><div class="dot"></div><p>Guardamos os dados da sua conta enquanto ela existir. Após a exclusão, os dados pessoais são removidos dos nossos sistemas, salvo obrigação legal de retenção.</p></li>
+        <li><div class="dot"></div><p>Usamos conexões criptografadas (HTTPS) e provedores que aplicam controles de segurança reconhecidos no mercado.</p></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div class="icon">👶</div>
+        <h2>Crianças</h2>
+      </div>
+      <div class="divider"></div>
+      <p>O aplicativo não é direcionado a menores de 13 anos e não coletamos intencionalmente dados dessa faixa etária. Se identificarmos esse tipo de coleta, os dados serão excluídos.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-head">
+        <div class="icon">⚖️</div>
+        <h2>Base legal e alterações</h2>
+      </div>
+      <div class="divider"></div>
+      <ul>
+        <li><div class="dot"></div><p>O tratamento dos dados segue a <strong>LGPD</strong> (Lei nº 13.709/2018), com base no seu consentimento, na execução do serviço e no legítimo interesse de manter e financiar o aplicativo.</p></li>
+        <li><div class="dot"></div><p>Podemos atualizar esta política. Mudanças relevantes serão indicadas pela data de &ldquo;última atualização&rdquo; e, quando cabível, avisadas dentro do app.</p></li>
       </ul>
     </div>
 
     <div class="footer">
-      <p>Dúvidas? Entre em contato: <a href="mailto:sertaotech1@gmail.com" style="color: #4ae183;">sertaotech1@gmail.com</a></p>
+      <p>Resenha Score &middot; desenvolvido por Sertão Tech</p>
+      <p>Dúvidas sobre privacidade? <a href="mailto:sertaotech1@gmail.com">sertaotech1@gmail.com</a></p>
     </div>
   </div>
 </body>
